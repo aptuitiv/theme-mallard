@@ -30,7 +30,6 @@
     <a class="Header-skipToMain" href="#main">skip to main content {{ macros.iconAriaHidden("chevron-small-right") }}</a>
     {{ _api.widgets.collection.get('notifications') }}
     <div class="visually-hidden">{{ source('snippets/svg-icons.twig') }}</div>
-    {% apply spaceless %}
     <header class="Header
         {%- if _core.theme.settings.headerStickyEnabled == 'yes' and _core.theme.settings.headerStickyHideOnScroll == 'yes' %} Header--hideOnScroll{% endif -%}
         {%- if _core.theme.settings.headerStickyEnabled == 'yes' and _core.theme.settings.headerStickyHideTopBar == 'yes' %} Header--hideTopBar{% endif -%}
@@ -109,4 +108,3 @@
             </div>
         </div>
     </header>
-    {% endapply %}
