@@ -93,8 +93,7 @@ const stickyHeader = {
 
     handleScroll() {
         const { scrollY } = window;
-        const isLargeScreen =
-            window.innerWidth >= this.smallScreenBreakpoint;
+        const isLargeScreen = window.innerWidth >= this.smallScreenBreakpoint;
         const hideEnabled = this.header.classList.contains(
             'Header--hideOnScroll',
         );
