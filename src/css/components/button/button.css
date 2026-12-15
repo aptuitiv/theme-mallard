@@ -44,8 +44,8 @@
 }
 
 /**
- * UI States
- */
+  * UI States
+  */
 
 .Button:hover,
 .Button[href^='tel']:hover,
@@ -62,15 +62,15 @@
 }
 
 /**
- * Color variants
- */
+  * Color variants
+  */
 
 .Button--alt,
 .Button--alt[href^='tel'] {
     background: var(--Button-alt-background);
     border: var(--Button-alt-border-width) solid var(--Button-alt-border-color);
     border-radius: var(--Button-alt-border-radius);
-    box-shadow: var(--Button-alt-box-shadow, var(--Button-box-shadow, none));
+    box-shadow: var(--Button-alt-box-shadow, none);
     color: var(--Button-alt-color);
     font-family: var(--Button-alt-font-family);
     font-size: var(--Button-alt-font-size);
@@ -92,10 +92,7 @@
 .Button--alt[href^='tel']:active {
     background: var(--Button-alt-background-hover);
     border-color: var(--Button-alt-border-color-hover);
-    box-shadow: var(
-        --Button-alt-box-shadow-hover,
-        var(--Button-alt-box-shadow, var(--Button-box-shadow-hover, var(--Button-box-shadow, none)))
-    );
+    box-shadow: var(--Button-alt-box-shadow-hover, var(--Button-alt-box-shadow, none));
     color: var(--Button-alt-color-hover);
     font-style: var(--Button-alt-font-style-hover);
     text-decoration: var(--Button-alt-text-decoration-hover);
@@ -106,7 +103,7 @@
     background: var(--Button-alt2-background);
     border: var(--Button-alt2-border-width) solid var(--Button-alt2-border-color);
     border-radius: var(--Button-alt2-border-radius);
-    box-shadow: var(--Button-alt2-box-shadow, var(--Button-box-shadow, none));
+    box-shadow: var(--Button-alt2-box-shadow, none);
     color: var(--Button-alt2-color);
     font-family: var(--Button-alt2-font-family);
     font-size: var(--Button-alt2-font-size);
@@ -128,18 +125,15 @@
 .Button--alt2[href^='tel']:active {
     background: var(--Button-alt2-background-hover);
     border-color: var(--Button-alt2-border-color-hover);
-    box-shadow: var(
-        --Button-alt2-box-shadow-hover,
-        var(--Button-alt2-box-shadow, var(--Button-box-shadow-hover, var(--Button-box-shadow, none)))
-    );
+    box-shadow: var(--Button-alt2-box-shadow-hover, var(--Button-alt2-box-shadow, none));
     color: var(--Button-alt2-color-hover);
     font-style: var(--Button-alt2-font-style-hover);
     text-decoration: var(--Button-alt2-text-decoration-hover);
 }
 
 /**
- * Size modifiers
- */
+  * Size modifiers
+  */
 
 .Button--lg,
 .Button--lg[href^='tel'] {
